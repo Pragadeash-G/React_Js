@@ -1,0 +1,49 @@
+.box {
+  border: 5px solid black;
+  height: 10em;
+  width: 30em;
+  background-color: skyblue;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px;
+
+}
+.boxlight{
+    border: 5px solid skyblue;
+    height: 10em;
+    width: 30em;
+    background-color: black;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    color: aliceblue;
+
+}
+
+.inputfield {
+  border-radius: 3px;
+  color: black;
+  font-family: cursive;
+
+}
+.h4{
+  color: black;
+}
+
+.label {
+  font-size: 15px;
+  font-family: cursive;
+}
+
+.btn {
+  
+  background-color: #007bff;
+  
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
